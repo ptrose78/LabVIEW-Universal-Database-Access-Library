@@ -17,3 +17,6 @@
 *.lvprojstate
 .cache/
 *.UserState
+
+# Database
+*.sqlite

@@ -1,5 +1,19 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="SQLite ODBC POC.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="857"/>
+          <SignalUID value="734"/>
+        </Generic>
+      </Probes>
+    </VI>
   </Target>
 </Configuration>
