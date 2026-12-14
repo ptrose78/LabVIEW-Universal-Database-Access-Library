@@ -8,14 +8,30 @@
 </Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Item Name="Controls" Type="Folder">
+		<Item Name="Create Registry Action.ctl" Type="VI" URL="../Controls/Create Registry Action.ctl"/>
+		<Item Name="DB Backend.ctl" Type="VI" URL="../Controls/DB Backend.ctl"/>
 		<Item Name="DB Configuration.ctl" Type="VI" URL="../Controls/DB Configuration.ctl"/>
 		<Item Name="DB Connection.ctl" Type="VI" URL="../Controls/DB Connection.ctl"/>
+		<Item Name="DB Error.ctl" Type="VI" URL="../Controls/DB Error.ctl"/>
 		<Item Name="DB Operation.ctl" Type="VI" URL="../Controls/DB Operation.ctl"/>
+		<Item Name="DB Parameter Array.ctl" Type="VI" URL="../Controls/DB Parameter Array.ctl"/>
+		<Item Name="DB Parameter.ctl" Type="VI" URL="../Controls/DB Parameter.ctl"/>
+		<Item Name="DB Query Result.ctl" Type="VI" URL="../Controls/DB Query Result.ctl"/>
+		<Item Name="DB Transaction State.ctl" Type="VI" URL="../Controls/DB Transaction State.ctl"/>
+		<Item Name="SQLite Connection Record Array.ctl" Type="VI" URL="../Controls/SQLite Connection Record Array.ctl"/>
+		<Item Name="SQLite Connection Record.ctl" Type="VI" URL="../Controls/SQLite Connection Record.ctl"/>
 	</Item>
 	<Item Name="Private" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>
+		<Item Name="SQLite" Type="Folder">
+			<Property Name="NI.SortType" Type="Int">3</Property>
+			<Item Name="SQLite Connection Registry.vi" Type="VI" URL="../Source/Private/SQLite Connection Registry.vi"/>
+			<Item Name="SQLite Find Connection Record.vi" Type="VI" URL="../Source/Private/SQLite Find Connection Record.vi"/>
+			<Item Name="SQLite Open Connection.vi" Type="VI" URL="../Source/Private/SQLite Open Connection.vi"/>
+		</Item>
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
+		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
 	</Item>
 </Library>
