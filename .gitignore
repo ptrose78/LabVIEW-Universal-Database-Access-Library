@@ -19,4 +19,4 @@
 *.UserState
 
 # Database
-*.sqlite
+UDAL_POC.sqlite
