@@ -10,6 +10,7 @@
 	<Item Name="Controls" Type="Folder">
 		<Item Name="DB Configuration.ctl" Type="VI" URL="../Controls/DB Configuration.ctl"/>
 		<Item Name="DB Connection.ctl" Type="VI" URL="../Controls/DB Connection.ctl"/>
+		<Item Name="DB Operation.ctl" Type="VI" URL="../Controls/DB Operation.ctl"/>
 	</Item>
 	<Item Name="Private" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">2</Property>

@@ -12,6 +12,8 @@
         <Generic>
           <SignalUID value="857"/>
           <SignalUID value="734"/>
+          <SignalUID value="568"/>
+          <SignalUID value="900"/>
         </Generic>
       </Probes>
     </VI>
