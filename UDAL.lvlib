@@ -32,7 +32,8 @@
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
+		<Item Name="Create DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/Create DB Execute Non-Query.vi"/>
+		<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
 	</Item>
-	<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
 </Library>
