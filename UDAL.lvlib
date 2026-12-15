@@ -34,4 +34,5 @@
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
 	</Item>
+	<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
 </Library>
