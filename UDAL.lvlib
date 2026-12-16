@@ -17,6 +17,7 @@
 		<Item Name="DB Parameter Array.ctl" Type="VI" URL="../Controls/DB Parameter Array.ctl"/>
 		<Item Name="DB Parameter.ctl" Type="VI" URL="../Controls/DB Parameter.ctl"/>
 		<Item Name="DB Query Result.ctl" Type="VI" URL="../Controls/DB Query Result.ctl"/>
+		<Item Name="DB Query Results.ctl" Type="VI" URL="../Controls/DB Query Results.ctl"/>
 		<Item Name="DB Transaction State.ctl" Type="VI" URL="../Controls/DB Transaction State.ctl"/>
 		<Item Name="SQLite Connection Record Array.ctl" Type="VI" URL="../Controls/SQLite Connection Record Array.ctl"/>
 		<Item Name="SQLite Connection Record.ctl" Type="VI" URL="../Controls/SQLite Connection Record.ctl"/>
@@ -26,14 +27,15 @@
 		<Item Name="SQLite" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="SQLite Connection Registry.vi" Type="VI" URL="../Source/Private/SQLite Connection Registry.vi"/>
-			<Item Name="SQLite Find Connection Record.vi" Type="VI" URL="../Source/Private/SQLite Find Connection Record.vi"/>
 			<Item Name="SQLite Open Connection.vi" Type="VI" URL="../Source/Private/SQLite Open Connection.vi"/>
 		</Item>
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
-		<Item Name="Create DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/Create DB Execute Non-Query.vi"/>
 		<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
+		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
+		<Item Name="DB Execute Query.vi" Type="VI" URL="../Source/Public/DB Execute Query.vi"/>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
+		<Item Name="SQLite Find Connection Record.vi" Type="VI" URL="../Source/Private/SQLite Find Connection Record.vi"/>
 	</Item>
 </Library>

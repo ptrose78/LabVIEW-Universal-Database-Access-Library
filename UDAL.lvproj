@@ -63,6 +63,7 @@
 		<Item Name="Tests" Type="Folder">
 			<Item Name="SQLite ODBC POC.vi" Type="VI" URL="../Tests/SQLite ODBC POC.vi"/>
 			<Item Name="SQLite CRUD POC.vi" Type="VI" URL="../Tests/SQLite CRUD POC.vi"/>
+			<Item Name="DB Execute Query Test.vi" Type="VI" URL="../Tests/DB Execute Query Test.vi"/>
 		</Item>
 		<Item Name="Type Definitions" Type="Folder">
 			<Item Name="UI Data.ctl" Type="VI" URL="../Controls/UI Data.ctl"/>

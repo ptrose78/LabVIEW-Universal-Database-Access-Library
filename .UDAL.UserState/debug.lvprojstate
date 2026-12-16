@@ -1,6 +1,21 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="DB Execute Query Test.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1926"/>
+          <SignalUID value="820"/>
+          <SignalUID value="469"/>
+        </Generic>
+      </Probes>
+    </VI>
     <VI name="SQLite CRUD POC.vi">
       <Breakpoints>
         <NodeIndexes>
@@ -15,6 +30,14 @@
           <SignalUID value="350"/>
           <SignalUID value="1184"/>
           <SignalUID value="2204"/>
+          <SignalUID value="1936"/>
+          <SignalUID value="2012"/>
+          <SignalUID value="1995"/>
+          <SignalUID value="1978"/>
+          <SignalUID value="1410"/>
+          <SignalUID value="1390"/>
+          <SignalUID value="1922"/>
+          <SignalUID value="995"/>
         </Generic>
       </Probes>
     </VI>
@@ -31,6 +54,172 @@
           <SignalUID value="734"/>
           <SignalUID value="568"/>
           <SignalUID value="900"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="SQLite.lvlib:Connection.lvclass:Prepare (pointers).vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="2433"/>
+          <SignalUID value="384"/>
+          <SignalUID value="1649"/>
+          <SignalUID value="1366"/>
+          <SignalUID value="2457"/>
+          <SignalUID value="2454"/>
+          <SignalUID value="1730"/>
+          <SignalUID value="1091"/>
+          <SignalUID value="1103"/>
+          <SignalUID value="1078"/>
+          <SignalUID value="1256"/>
+          <SignalUID value="2388"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="UDAL.lvlib:DB Close Connection.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="2320"/>
+          <SignalUID value="2276"/>
+          <SignalUID value="2257"/>
+          <SignalUID value="3307"/>
+          <SignalUID value="1873"/>
+          <SignalUID value="3319"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="UDAL.lvlib:DB Execute Query.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="2076"/>
+          <SignalUID value="2064"/>
+          <SignalUID value="2104"/>
+          <SignalUID value="1885"/>
+          <SignalUID value="2090"/>
+          <SignalUID value="714"/>
+          <SignalUID value="394"/>
+          <SignalUID value="1113"/>
+          <SignalUID value="1060"/>
+          <SignalUID value="878"/>
+          <SignalUID value="871"/>
+          <SignalUID value="715"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="UDAL.lvlib:DB Open Connection.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1527"/>
+          <SignalUID value="1249"/>
+          <SignalUID value="1501"/>
+          <SignalUID value="1250"/>
+          <SignalUID value="2697"/>
+          <SignalUID value="3367"/>
+          <SignalUID value="887"/>
+          <SignalUID value="372"/>
+          <SignalUID value="864"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="UDAL.lvlib:SQLite Connection Registry.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="4162"/>
+          <SignalUID value="1014"/>
+          <SignalUID value="2233"/>
+          <SignalUID value="1710"/>
+          <SignalUID value="2332"/>
+          <SignalUID value="2218"/>
+          <SignalUID value="2215"/>
+          <SignalUID value="1435"/>
+          <SignalUID value="354"/>
+          <SignalUID value="2735"/>
+          <SignalUID value="1900"/>
+          <SignalUID value="1635"/>
+          <SignalUID value="1613"/>
+          <SignalUID value="1282"/>
+          <SignalUID value="2335"/>
+          <SignalUID value="2239"/>
+          <SignalUID value="1815"/>
+          <SignalUID value="2907"/>
+          <SignalUID value="2536"/>
+          <SignalUID value="2230"/>
+          <SignalUID value="2236"/>
+          <SignalUID value="2343"/>
+          <SignalUID value="2341"/>
+          <SignalUID value="239"/>
+          <SignalUID value="995"/>
+          <SignalUID value="2076"/>
+          <SignalUID value="2125"/>
+          <SignalUID value="2160"/>
+          <SignalUID value="2917"/>
+          <SignalUID value="3167"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Untitled 1">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="281"/>
+          <SignalUID value="447"/>
+          <SignalUID value="2719"/>
+          <SignalUID value="3446"/>
+          <SignalUID value="3458"/>
+          <SignalUID value="3464"/>
+          <SignalUID value="3427"/>
+          <SignalUID value="3434"/>
+          <SignalUID value="316"/>
+          <SignalUID value="3470"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Untitled 1 (SubVI)">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="437"/>
+          <SignalUID value="593"/>
+          <SignalUID value="668"/>
         </Generic>
       </Probes>
     </VI>
