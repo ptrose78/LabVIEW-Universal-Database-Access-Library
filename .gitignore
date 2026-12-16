@@ -21,3 +21,7 @@
 # Database
 UDAL_POC.sqlite
 *.sqlite
+
+# Directories
+.UDAL.UserState
+**/.UDAL.UserState/
