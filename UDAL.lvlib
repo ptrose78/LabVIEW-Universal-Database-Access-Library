@@ -27,6 +27,7 @@
 		<Item Name="SQLite" Type="Folder">
 			<Property Name="NI.SortType" Type="Int">3</Property>
 			<Item Name="SQLite Connection Registry.vi" Type="VI" URL="../Source/Private/SQLite Connection Registry.vi"/>
+			<Item Name="SQLite Find Connection Record.vi" Type="VI" URL="../Source/Private/SQLite Find Connection Record.vi"/>
 			<Item Name="SQLite Open Connection.vi" Type="VI" URL="../Source/Private/SQLite Open Connection.vi"/>
 		</Item>
 	</Item>
@@ -36,6 +37,5 @@
 		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
 		<Item Name="DB Execute Query.vi" Type="VI" URL="../Source/Public/DB Execute Query.vi"/>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
-		<Item Name="SQLite Find Connection Record.vi" Type="VI" URL="../Source/Private/SQLite Find Connection Record.vi"/>
 	</Item>
 </Library>

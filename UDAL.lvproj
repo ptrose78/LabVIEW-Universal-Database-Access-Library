@@ -70,6 +70,8 @@
 		</Item>
 		<Item Name="UDAL.lvlib" Type="Library" URL="../UDAL.lvlib"/>
 		<Item Name="Main.vi" Type="VI" URL="../Source/Main.vi"/>
+		<Item Name="DB Execute Non-Query Test.vi" Type="VI" URL="../Tests/DB Execute Non-Query Test.vi"/>
+		<Item Name="DB Parameter Cluster.ctl" Type="VI" URL="../Controls/DB Parameter Cluster.ctl"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Main Application" Type="EXE">
