@@ -33,6 +33,7 @@
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
+		<Item Name="DB Begin Transaction.vi" Type="VI" URL="../Source/Public/DB Begin Transaction.vi"/>
 		<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
 		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
 		<Item Name="DB Execute Query.vi" Type="VI" URL="../Source/Public/DB Execute Query.vi"/>
