@@ -20,3 +20,4 @@
 
 # Database
 UDAL_POC.sqlite
+*.sqlite

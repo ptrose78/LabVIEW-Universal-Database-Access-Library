@@ -70,6 +70,9 @@
 		<Item Name="Type Definitions" Type="Folder">
 			<Item Name="UI Data.ctl" Type="VI" URL="../Controls/UI Data.ctl"/>
 		</Item>
+		<Item Name="Examples" Type="Folder">
+			<Item Name="UDAL Example Application" Type="Folder"/>
+		</Item>
 		<Item Name="UDAL.lvlib" Type="Library" URL="../UDAL.lvlib"/>
 		<Item Name="Main.vi" Type="VI" URL="../Source/Main.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>

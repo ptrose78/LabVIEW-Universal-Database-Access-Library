@@ -1,6 +1,25 @@
 <Configuration>
   <Target name="My Computer">
     <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="DB Transaction Test.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1514"/>
+          <SignalUID value="1243"/>
+          <SignalUID value="1040"/>
+          <SignalUID value="1558"/>
+          <SignalUID value="1709"/>
+          <SignalUID value="1536"/>
+          <SignalUID value="1302"/>
+        </Generic>
+      </Probes>
+    </VI>
     <VI name="SQLite CRUD POC.vi">
       <Breakpoints>
         <NodeIndexes>
