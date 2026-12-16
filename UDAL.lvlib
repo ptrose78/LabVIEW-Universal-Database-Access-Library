@@ -41,6 +41,6 @@
 		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
 		<Item Name="DB Execute Query.vi" Type="VI" URL="../Source/Public/DB Execute Query.vi"/>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
+		<Item Name="DB Rollback Transaction.vi" Type="VI" URL="../Source/Public/DB Rollback Transaction.vi"/>
 	</Item>
-	<Item Name="DB Rollback Transaction.vi" Type="VI" URL="../Source/Public/DB Rollback Transaction.vi"/>
 </Library>
