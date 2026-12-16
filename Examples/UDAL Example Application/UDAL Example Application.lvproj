@@ -12,7 +12,10 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Controls" Type="Folder"/>
+		<Item Name="Controls" Type="Folder">
+			<Item Name="Calibration Record.ctl" Type="VI" URL="../Controls/Calibration Record.ctl"/>
+			<Item Name="Diagnostics.ctl" Type="VI" URL="../Controls/Diagnostics.ctl"/>
+		</Item>
 		<Item Name="Data" Type="Folder"/>
 		<Item Name="Database" Type="Folder"/>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
