@@ -35,11 +35,12 @@
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
-		<Item Name="Create DB Commit Transaction.vi" Type="VI" URL="../Source/Public/Create DB Commit Transaction.vi"/>
 		<Item Name="DB Begin Transaction.vi" Type="VI" URL="../Source/Public/DB Begin Transaction.vi"/>
 		<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
+		<Item Name="DB Commit Transaction.vi" Type="VI" URL="../Source/Public/DB Commit Transaction.vi"/>
 		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
 		<Item Name="DB Execute Query.vi" Type="VI" URL="../Source/Public/DB Execute Query.vi"/>
 		<Item Name="DB Open Connection.vi" Type="VI" URL="../Source/Public/DB Open Connection.vi"/>
 	</Item>
+	<Item Name="DB Rollback Transaction.vi" Type="VI" URL="../Source/Public/DB Rollback Transaction.vi"/>
 </Library>
