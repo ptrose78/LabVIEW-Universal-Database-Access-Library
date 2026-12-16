@@ -18,6 +18,7 @@
 		</Item>
 		<Item Name="Data" Type="Folder"/>
 		<Item Name="Database" Type="Folder"/>
+		<Item Name="DB Find Calibration Record.vi" Type="VI" URL="../DB Find Calibration Record.vi"/>
 		<Item Name="Main.vi" Type="VI" URL="../Main.vi"/>
 		<Item Name="UDAL.lvlib" Type="Library" URL="../../../UDAL.lvlib"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
