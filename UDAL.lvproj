@@ -63,15 +63,15 @@
 		<Item Name="Tests" Type="Folder">
 			<Item Name="SQLite ODBC POC.vi" Type="VI" URL="../Tests/SQLite ODBC POC.vi"/>
 			<Item Name="SQLite CRUD POC.vi" Type="VI" URL="../Tests/SQLite CRUD POC.vi"/>
+			<Item Name="DB Execute Non-Query Test.vi" Type="VI" URL="../Tests/DB Execute Non-Query Test.vi"/>
 			<Item Name="DB Execute Query Test.vi" Type="VI" URL="../Tests/DB Execute Query Test.vi"/>
+			<Item Name="DB Transaction Test.vi" Type="VI" URL="../Tests/DB Transaction Test.vi"/>
 		</Item>
 		<Item Name="Type Definitions" Type="Folder">
 			<Item Name="UI Data.ctl" Type="VI" URL="../Controls/UI Data.ctl"/>
 		</Item>
 		<Item Name="UDAL.lvlib" Type="Library" URL="../UDAL.lvlib"/>
 		<Item Name="Main.vi" Type="VI" URL="../Source/Main.vi"/>
-		<Item Name="DB Execute Non-Query Test.vi" Type="VI" URL="../Tests/DB Execute Non-Query Test.vi"/>
-		<Item Name="DB Parameter Cluster.ctl" Type="VI" URL="../Controls/DB Parameter Cluster.ctl"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build">
 			<Item Name="Main Application" Type="EXE">

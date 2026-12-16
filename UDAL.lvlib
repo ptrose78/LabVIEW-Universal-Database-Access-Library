@@ -8,14 +8,16 @@
 </Property>
 	<Property Name="NI.LV.All.SourceOnly" Type="Bool">true</Property>
 	<Item Name="Controls" Type="Folder">
+		<Property Name="NI.SortType" Type="Int">3</Property>
 		<Item Name="Create Registry Action.ctl" Type="VI" URL="../Controls/Create Registry Action.ctl"/>
 		<Item Name="DB Backend.ctl" Type="VI" URL="../Controls/DB Backend.ctl"/>
 		<Item Name="DB Configuration.ctl" Type="VI" URL="../Controls/DB Configuration.ctl"/>
 		<Item Name="DB Connection.ctl" Type="VI" URL="../Controls/DB Connection.ctl"/>
 		<Item Name="DB Error.ctl" Type="VI" URL="../Controls/DB Error.ctl"/>
 		<Item Name="DB Operation.ctl" Type="VI" URL="../Controls/DB Operation.ctl"/>
-		<Item Name="DB Parameter Array.ctl" Type="VI" URL="../Controls/DB Parameter Array.ctl"/>
 		<Item Name="DB Parameter.ctl" Type="VI" URL="../Controls/DB Parameter.ctl"/>
+		<Item Name="DB Parameter Array.ctl" Type="VI" URL="../Controls/DB Parameter Array.ctl"/>
+		<Item Name="DB Parameter Cluster.ctl" Type="VI" URL="../Controls/DB Parameter Cluster.ctl"/>
 		<Item Name="DB Query Result.ctl" Type="VI" URL="../Controls/DB Query Result.ctl"/>
 		<Item Name="DB Query Results.ctl" Type="VI" URL="../Controls/DB Query Results.ctl"/>
 		<Item Name="DB Transaction State.ctl" Type="VI" URL="../Controls/DB Transaction State.ctl"/>
@@ -33,6 +35,7 @@
 	</Item>
 	<Item Name="Public" Type="Folder">
 		<Property Name="NI.LibItem.Scope" Type="Int">1</Property>
+		<Item Name="Create DB Commit Transaction.vi" Type="VI" URL="../Source/Public/Create DB Commit Transaction.vi"/>
 		<Item Name="DB Begin Transaction.vi" Type="VI" URL="../Source/Public/DB Begin Transaction.vi"/>
 		<Item Name="DB Close Connection.vi" Type="VI" URL="../Source/Public/DB Close Connection.vi"/>
 		<Item Name="DB Execute Non-Query.vi" Type="VI" URL="../Source/Public/DB Execute Non-Query.vi"/>
