@@ -25,3 +25,7 @@ UDAL_POC.sqlite
 # Directories
 .UDAL.UserState
 **/.UDAL.UserState/
+
+# LabVIEW local project settings
+*.lvps
+*.lvlps
